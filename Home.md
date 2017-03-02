@@ -37,6 +37,13 @@ home.component calls mapService to initialize Map.
 onChange()
 if user changes select value from control.component, control.component fires API call via earthquakeService. Result gets distributed to create new Marker and redraw Bar chart.
 
+## Installation
+
+* git clone https://github.com/frometor/earthquake.git
+* cd earthquake
+* npm install
+* ng serve
+
 ## TODO
 * css align of control.component, chart.component and Map
 * markerControlService and (d3.js) chart.Component should use same color programatically
